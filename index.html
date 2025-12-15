@@ -1,0 +1,734 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,700&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,800&family=Newsreader:opsz,wght@6..72,700&display=swap"
+        rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Aoboshi+One&family=Inter:opsz,wght@14..32,800&display=swap"
+        rel="stylesheet">
+    <link href="./output.css" rel="stylesheet">
+    <style>
+        .font-newsreader {
+            font-family: 'Newsreader', sans-serif;
+        }
+
+        .font-inter {
+            font-family: 'Inter', inter;
+        }
+
+        .font-aoboshi-one-regular {
+            font-family: "Aoboshi One", serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="bg-[#EAF7FF]">
+        <div class="hidden md:flex px-5 md:px-30 text-[#F49A31] justify-between py-1 items-center">
+            <div class="text-sm font-semibold">Info@curavidahealth.com</div>
+            <div class="space-x-5 flex ">
+                <div class="flex space-x-1 items-center"><img src="phone.png" alt="phone" class="h-4 w-4">
+                    <span class="font-semibold font-aoboshi-one-regular">+91 92721 33228</span>
+                </div>
+                <div class="">
+                    <button class="font-semibold px-3 py-1.5 bg-[#F49A31] text-white rounded-sm flex">Request Call Back
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="size-6">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <div class="px-5 md:px-30 hidden md:flex justify-between items-center h-15 shadow-2xs ">
+        <div class="font-bold text-lg text-[#F49A31]">CURAVIDA HOME HEALTH</div>
+        <div class="flex space-x-5">
+            <ul class="flex items-center space-x-10 text-gray-300">
+                <li class="text-gray-500 font-aoboshi-one-regular font-bold hover:text-[#686868]">About</li>
+                <li class="text-[#686868] font-aoboshi-one-regular font-bold flex items-center">Services <img
+                        src="down.png" alt="down" class="h-3.5 w-3.5 text-gray-300">
+                </li>
+                <li class="flex items-center font-aoboshi-one-regular font-bold text-[#686868] ">Care Packages <img
+                        src="down.png" alt="down" class="h-3.5 w-3.5">
+                </li>
+                <li class="text-[#686868] font-aoboshi-one-regular font-bold">Resoures</li>
+                <li class="text-[#686868] font-aoboshi-one-regular font-bold">Contact Us</li>
+            </ul>
+            <button
+                class="flex items-center text-[#F49A31] cursor-pointer px-5 py-2.5 border border-[#F49A31] rounded-md font-aoboshi-one-regular font-bold">Login
+                <img src=" login.png" alt="login " class="h-5 w-5 p-0.5"> </button>
+        </div>
+    </div>
+    <section class="flex-row md:flex px-5 md:px-30 my-15 justify-between">
+        <div class="md:max-[600px]">
+            <div class="flex items-end space-x-1"> <img src="homw.png" alt="home" class="max-w-8 md:max-w-25 ">
+                <div class="text-[#F49A31] font-extrabold text-xs md:text-xl font-inter">CURAVIDA <br><span
+                        class="">HOME HEALTH</span> </div>
+            </div>
+            <div class=" font-newsreader text-xl md:text-6xl leading-[125%] my-4 md:my-5 font-bold"> Your partner in
+                <br><span class="text-[#F49A31] "> Premium </span>Home <br>Healthcare
+            </div>
+            <p class=" mb-4 md:mb-5 text-xs md:text-lg text-[#868686] font-semibold ">Are you looking for a full-day or
+                24/7 caregiver?</p> <button
+                class="bg-[#F49A31] text-xs md:text-lg font-aoboshi-one-regular font-lightbold text-white rounded-full px-4 py-2 ">Submit
+                your requirement</button>
+        </div>
+        <div class=""> <img src="group.png" alt="group" class="md:max-w-150"> </div>
+    </section>
+
+
+    <section class="px-5 md:px-10 grid grid-cols-1 md:grid-cols-3 bg-[#2B9ADC] text-white py-10 mt-25">
+
+        <div class="flex flex-col items-center justify-center
+        border-b md:border-b-0 md:border-r
+        border-white/40
+        pb-8 md:pb-0 md:pr-6">
+
+            <img src="trained.png" alt="trained" class="w-9 md:w-10">
+
+            <h2 class="text-lg md:text-2xl font-aoboshi-one-regular pt-3 text-center">
+                Trained & Verified Caregivers
+            </h2>
+
+            <span class="text-sm text-[#E5E5E5] text-center
+            max-w-xs md:max-w-95
+            pt-3 font-lightbold font-aoboshi-one-regular">
+                In-house trained caregivers skilled in professionalism and mannerisms,
+                with thorough identity and criminal background checks.
+            </span>
+        </div>
+
+        <div class="flex flex-col items-center justify-center
+        border-b md:border-b-0 md:border-r
+        border-white/40
+        py-8 md:py-0 md:px-6">
+
+            <img src="personlised.png" alt="personlised" class="w-7 md:w-10">
+
+            <h2 class="text-lg md:text-2xl font-aoboshi-one-regular pt-3 text-center">
+                Personalized Care
+            </h2>
+
+            <span class="text-sm text-[#E5E5E5] text-center
+            max-w-xs md:max-w-90
+            pt-3 font-lightbold font-aoboshi-one-regular">
+                Care Plan is tailored to each patient after careful consideration of their
+                needs by the Care Manager, who is a qualified nurse.
+            </span>
+        </div>
+
+        <div class="flex flex-col items-center justify-center pt-8 md:pt-0 md:pl-6">
+
+            <img src="regular.png" alt="regular" class="w-7 md:w-10">
+
+            <h2 class="text-lg md:text-2xl font-aoboshi-one-regular pt-3 text-center">
+                Regular Care Updates
+            </h2>
+
+            <span
+                class="text-sm text-[#E5E5E5] text-center max-w-xs md:max-w-90 pt-3 font-lightbold font-aoboshi-one-regular">
+                Daily, Weekly & Monthly Reports are shared with the patient attendants
+                to keep them informed on patient’s health.
+            </span>
+        </div>
+
+    </section>
+
+
+    <section class="px-5 md:pl-30 md:pr-20 mt-30 mb-20 flex gap-16">
+        <div class="relative">
+            <img src="vrdots.png" alt="df" class="-z-10 w-17 absolute -top-15 -left-8">
+            <img src="vrdots.png" alt="df" class="-z-10 w-17 absolute -top-15 left-10">
+            <img src="thwopics.png" alt="twopics" class=" md:h-115 md:max-w-300 rounded-lg">
+            <img src="patientthread.png" alt="dfg" class="absolute -right-170 top-65 max-w-40">
+            <img src="yellowstar.png" alt="dfg" class="absolute -right-105 top-12 h-5 w-5">
+            <img src="pinktwostar.png" alt="dfg" class="absolute -right-13 top-4 w-6 h-6">
+            <img src="graytwostar.png" alt="dfg" class="absolute -right-90 top-55 w-10 h-10">
+            <img src="greentwostar.png" alt="dfg" class="absolute -right-115 top-70 w-6 h-6">
+
+        </div>
+        <div class="">
+            <div class="text-sm md:text-5xl font-bold font-aoboshi-one-regular">
+                We make patient care <br>
+                <div class="mt-6"><span class="text-[#F49A31]">stress-free</span> for you</div>
+            </div>
+            <p class="my-4 text-sm font-aoboshi-one-regular text-[#868686]">With our dedicated team of experts, we take
+                the
+                guesswork out of
+                care-giving.
+                Experience
+                the peace of
+                mind
+                that comes with knowing your loved one is receiving the highest quality care possible.</p>
+
+            <ul class="space-y-5">
+                <li
+                    class="text-sm md:text-sm flex font-bold text-[#323A47] font-aoboshi-one-regular items-center gap-4">
+                    <img src="love.png" alt="love" class="h-5 w-5"> Dedicated Care Manager
+                </li>
+                <li
+                    class="text-sm md:text-sm flex font-bold text-[#323A47] font-aoboshi-one-regular items-center gap-4">
+                    <img src="love.png" alt="love" class="h-5 w-5"> Personalised Care Plans
+                </li>
+                <li
+                    class="text-sm md:text-sm flex font-bold text-[#323A47] font-aoboshi-one-regular items-center gap-4">
+                    <img src="love.png" alt="love" class="h-5 w-5"> Ongoing support via calls & home visits
+                </li>
+                <li
+                    class="text-sm md:text-sm flex font-bold text-[#323A47] font-aoboshi-one-regular items-center gap-4">
+                    <img src="love.png" alt="love" class="h-5 w-5"> Background-verified caregivers
+                </li>
+            </ul>
+
+            <button
+                class="flex gap-1 text-white bg-[#F49A31] px-10 py-2 mt-7 rounded-full font-aoboshi-one-regular">About
+                Us<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                    stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+                </svg>
+            </button>
+        </div>
+    </section>
+    <section class="bg-linear-to-r from-[#2B9ADC] to-[#90CAEF] px-5 md:px-30 relative">
+        <div class="absolute inset-0 opacity-10 bg-cover bg-center" style="background-image:url('/bgour.png')">
+        </div>
+
+        <div class="flex flex-col justify-center items-center">
+            <h1 class="flex items-center font-aoboshi-one-regular text-white mt-15 mb-4 text-3xl font-semibold">Our
+                Services</h1>
+            <p class="flex items-center text-center text-white text-sm font-aoboshi-one-regular mb-10">Discover our
+                range of specialized home
+                healthcare services
+                designed to meet your
+                unique needs.
+                From Elder Care to Post-Op support, our dedicated team is here to provide<br>compassionate and
+                professional
+                care.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-2 pb-10">
+            <div class="h-100 bg-[#C7EAFF] rounded-lg font-aoboshi-one-regular relative">
+                <div class="p-5">
+                    <img src="eldercare.png" alt="sme" class="max-w-61.5">
+
+                </div>
+                <span class="px-5 text-lg font-lightbold">Elder Care</span>
+                <p class="px-5 text-sm mt-3 text-[#868686] font-aoboshi-one-regular">We provide compassionate support
+                    and assistance to seniors,
+                    ensuring their
+                    comfort and
+                    well-being. </p>
+                <img src="left.png" alt="dfg"
+                    class="bg-[#F49A31] absolute right-67.5 top-40 shadow-2xl rounded-full h-7 w-7">
+
+
+            </div>
+
+            <div class="h-100 bg-[#C7EAFF] rounded-lg">
+                <div class="p-5">
+                    <img src="postoperation.png" alt="sme" class="max-w-61.5">
+
+                </div>
+                <span class="px-5 text-lg font-bold">Post-Operative Care</span>
+                <p class="px-5 text-sm mt-3 font-aoboshi-one-regular text-[#868686]">Recover smoothly as we assist with
+                    wound care, pain
+                    management, and mobility to promote healing.</p>
+
+            </div>
+
+            <div class="h-100 bg-[#C7EAFF] rounded-lg">
+                <div class="p-5">
+                    <img src="chronological.png" alt="sme" class="max-w-61.5">
+
+                </div>
+                <span class="px-5 text-lg font-bold">Chronic Condition Care</span>
+                <p class="px-5 text-sm mt-3 font-aoboshi-one-regular text-[#868686]">Manage chronic conditions with our
+                    expert care, designed to
+                    help you maintain a healthy life. </p>
+
+            </div>
+
+            <div class="h-100 bg-[#C7EAFF] rounded-lg relative">
+                <div class="p-5">
+                    <img src="palli.png" alt="sme" class="max-w-61.5">
+
+                </div>
+                <span class="text-lg px-5 font-bold">Palliative Care</span>
+                <p class="px-5 text-sm mt-3 font-aoboshi-one-regular text-[#868686]">We support your loved one with
+                    life-limiting conditions to
+                    live with dignity, all in the familiarity and comfort of their homes.</p>
+                <img src="right.png" alt="dfg"
+                    class="bg-[#F49A31] absolute -right-3 top-40 shadow-2xl rounded-full h-7 w-7">
+
+            </div>
+
+        </div>
+        <div class="flex justify-center gap-2 pb-15">
+            <span class="w-2.5 h-2.5 bg-white rounded-full"></span>
+            <span class="w-2.5 h-2.5 bg-[#2B9ADC] rounded-full"></span>
+        </div>
+    </section>
+    <section class="px-5 md:px-30 my-20 relative">
+
+        <!-- Heading -->
+        <span class="flex justify-center text-xl md:text-4xl
+           font-aoboshi-one-regular font-bold mb-10 md:mb-15
+           text-center">
+            How to book Care Services?
+        </span>
+
+        <!-- Steps -->
+        <div class="grid grid-cols-2 md:grid-cols-4
+           gap-y-12 md:gap-y-0 gap-x-6
+           text-center">
+
+            <div class="flex flex-col items-center">
+                <img src="phone1.png" class="w-32 md:max-w-50">
+                <span class="text-[#2B9ADC] font-aoboshi-one-regular
+               text-sm md:text-lg font-bold mt-5">
+                    Share Requirements
+                </span>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <img src="phone2.png" class="w-32 md:max-w-50">
+                <span class="text-[#2B9ADC] font-aoboshi-one-regular
+               text-sm md:text-lg font-bold mt-5">
+                    Finalise Care Plan
+                </span>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <img src="phone3.png" class="w-32 md:max-w-50">
+                <span class="text-[#2B9ADC] font-aoboshi-one-regular
+               text-sm md:text-lg font-bold mt-5">
+                    Caregiver is assigned
+                </span>
+            </div>
+
+            <div class="flex flex-col items-center">
+                <img src="phone4.png" class="w-32 md:max-w-50">
+                <span class="text-[#2B9ADC] font-aoboshi-one-regular
+            text-sm md:text-lg font-bold mt-5">
+                    Service Starts
+                </span>
+            </div>
+
+        </div>
+
+        <!-- Decorative stars (DESKTOP ONLY – matches screenshot) -->
+        <div class="hidden md:block">
+            <img src="yellowstar.png" class="absolute top-12 right-260 h-5 w-5">
+            <img src="pinktwostar.png" class="absolute right-280 -top-10 w-6 h-6">
+            <img src="graytwostar.png" class="absolute right-100 -top-10 w-10 h-10">
+            <img src="greentwostar.png" class="absolute right-80 top-6 w-6 h-6">
+        </div>
+
+    </section>
+
+    <section class="px-10 md:px-50 relative">
+        <div class="flex justify-center font-bold text-4xl font-aoboshi-one-regular">Choose Care <span
+                class="text-[#F49A31]">Packages</span>
+        </div>
+        <img src="chooseleft.png" alt="dfg" class="absolute top-85 left-7 max-w-35">
+        <p class="flex justify-center text-center mt-3 text-sm font-aoboshi-one-regular mb-10 text-[#868686]">Here are
+            care packages designed to
+            meet your
+            needs.
+            Choose
+            the best option for personalized<br>
+            care.</p>
+        <div class="grid grid-cols-1 md:grid-cols-3 ">
+            <div class="font-aoboshi-one-regular h-120 w-80 bg-[#318AC3] rounded-md p-5 flex-col text-white">
+                <h1 class=" text-2xl">Basic Care</h1>
+                <div class="text-5xl font-lightbold">950 INR <span class="text-sm">per day</span></div>
+                <span class="text-sm">Lorem ipsum dolor sit amet aliquet
+                    sodales arcu </span>
+                <hr>
+                <div class="flex gap-2 items-center mt-5">
+                    <img src="tick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Shower Bath / Assist with bathing</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5">
+                    <img src="tick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Assist to Washroom</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5">
+                    <img src="tick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Medication Reminders</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#5EBEFB]">
+                    <img src="tick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Recording vital signs</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#5EBEFB]">
+                    <img src="tick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Assist With Walking</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#5EBEFB]">
+                    <img src="tick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Assist with home exercises</p>
+                </div>
+                <div class="flex justify-center my-5">
+                    <button class="px-7 py-2 rounded-lg cursor-pointer   bg-white text-[#318AC3]  ">Get
+                        Started</button>
+                </div>
+
+
+            </div>
+
+            <div
+                class="h-120 w-80 bg-white rounded-md p-5 flex-col text-white font-aoboshi-one-regular  border border-[#318AC3]">
+                <h1 class=" text-2xl  text-[#318AC3] font-lightbold ">Comprehensive Care</h1>
+                <div class="text-5xl font-lightbold  text-[#318AC3]  ">1050 INR<span class="text-sm">per day</span>
+                </div>
+                <span class="text-sm  text-[#318AC3]  ">Lorem ipsum dolor sit amet aliquet
+                    sodales arcu </span>
+                <div class="flex gap-2 items-center mt-5  text-[#318AC3]  ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Activities covered in Basic Care</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3]">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">O2 Management</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3]">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Insuline Management</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3]">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Tube Feeding</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#5EBEFB]">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Wound Care</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#5EBEFB]">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Deep Bedsore Management</p>
+                </div>
+                <div class="flex justify-center my-5">
+                    <button class="px-7 py-2 rounded-lg cursor-pointer   text-white bg-[#318AC3]  ">Get
+                        Started</button>
+                </div>
+                <div
+                    class="font-aoboshi-one-regular text-sm text-[#FFFFFF] rounded-md bg-[#2B9ADC] px-10 py-3 absolute top-27 right-155">
+                    Recommended
+                </div>
+
+
+            </div>
+
+            <div
+                class="h-120 w-80 font-aoboshi-one-regular bg-white rounded-md p-5 flex-col text-white border border-[#318AC3]">
+                <h1 class=" text-2xl font-light text-[#318AC3]">Advanced Care</h1>
+                <div class="text-5xl text-[#318AC3] font-lightbold">1599 INR<span class="text-sm">per day</span></div>
+                <span class="text-sm text-[#318AC3]">Lorem ipsum dolor sit amet aliquet
+                    sodales arcu </span>
+                <hr>
+                <div class="flex gap-2  items-center mt-5 text-[#318AC3] ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Lorem ipsum dolor s</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3] ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Lorem ipsum dolor afds</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3] ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Lorem ipsum dolor fsfwrrfs</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3] ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Lorem ipsum dolor s</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3] ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text-sm">Lorem ipsum dolor s</p>
+                </div>
+                <div class="flex gap-2 items-center mt-5 text-[#318AC3] ">
+                    <img src="bluetick.png" alt="tick" class="h-3 w-3">
+                    <p class="text- sm">Lorem ipsum dolor s</p>
+                </div>
+                <div class="flex justify-center my-5">
+                    <button class="px-7 py-2 rounded-lg cursor-pointer    text-white bg-[#318AC3]  ">Get
+                        Started</button>
+                </div>
+
+
+            </div>
+
+
+        </div>
+    </section>
+    <section class="relative bg-linear-to-r from-[#2B9ADC] to-[#8FCEF6] px-5 md:px-20 mt-30">
+        <img src="vrdots.png" alt="dfg" class="max-w-50 -z-30 absolute top-10 right-50">
+        <div class="flex flex-col p-7 py-15">
+            <span class="text-[#F49A31] text-3xl font-bold font-inter">CURAVIDA HOME HEALTH</span>
+            <span class="text-white text-4xl leading-13 mt-4 font-semibold font-aoboshi-one-regular">Your Most Trusted
+                At-Home<br>
+                Healthcare Service
+                Provider</span>
+            <span class="text-[#ECECEC] text-sm font-aoboshi-one-regular mt-4 pb-5">We provide long-term care packages
+                for
+                24/7
+                and 12
+                hour (day/night)
+                <br>support. We
+                are commited to
+                providing compassionate and effective<br> care to all of our patients.</span>
+        </div>
+        <div class="">
+            <img src="whitethread.png" alt="dfg" class="absolute top-60 right-150 z-100  max-w-40 ">
+        </div>
+        <div class="">
+            <img src="vrdots.png" alt="dsfg" class="absolute top-10 right-120 w-17">
+        </div>
+        <div class="flex absolute gap-2 top-46 right-107 z-50 bg-white px-4  py-2 rounded-sm">
+            <img src="orangephone.png" alt="pghdk" class="h-11 rounded-sm w-11 bg-[#F49A31] p-1">
+            <div class="flex flex-col gap-1 font-aoboshi-one-regular">
+                <span class="text-sm font-lightbold">Call Us</span>
+                <span class="text-sm fontlightbold">+91 953896795</span>
+            </div>
+        </div>
+        <div class="">
+            <img src="grand.png" alt="grand" class="z-0 max-w-110 absolute right-16 -top-13.5 ">
+        </div>
+
+    </section>
+    <section class="px-5 pt-30 md:px-30 bg-linear-to-r from-[#FBF6EE] to-[#A1C4DA] relative">
+        <img src="quesright.png" alt="dfg" class="absolute right-0 top-25 max-w-40">
+        <div class="font-aoboshi-one-regular">
+            <h1 class="text-4xl font-lightbold">Frequently Asked <span
+                    class="text-[#F49A31] font-lightbold text-4xl">Questions</span></h1>
+            <p class="text-sm text-[#868686] mt-4">Here are answers to common questions about our services. Find the
+                information you need
+                below.
+            </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 md: gap-4 pt-10 pb-20 font-aoboshi-one-regular">
+
+            <div class="p-3 md:p-7 shadow-xs border border-[#AFE0FD] bg-[#FFFFFF]">
+                <h5 class="text-[#2B9ADC] font-lightbold">Can I book short term services (Ex. 3 days)?
+                </h5>
+                <p class="text-sm text-[#868686] mt-3">The minimum duration for booking Curavida Health Care Services is
+                    15
+                    days.
+                </p>
+            </div>
+
+            <div class="p-3 md:p-7 shadow-xs border border-[#AFE0FD] bg-[#FFFFFF] ">
+                <h5 class="text-[#2B9ADC] font-semibold">When can you start the care services at the earliest?
+
+                </h5>
+                <p class="text-sm text-[#868686] mt-3">After we receive details about the patient's condition and their
+                    requirements,
+                    we assign the caregiver within 4-5 days and start the services. It will take us
+                    a maximum of 7 days to start the services.
+
+                </p>
+            </div>
+
+            <div class="p-3 md:p-7 shadow-xs border border-[#AFE0FD] bg-[#FFFFFF]">
+                <h5 class="text-[#2B9ADC] font-semibold">How to book the care services?
+
+                </h5>
+                <p class="text-sm text-[#868686] mt-3">1. Share Care requirements with your experience Manager 2.
+                    Receive
+                    &
+                    Confirm Care Plan 3. Pay Token Amount & book the services
+                </p>
+            </div>
+
+            <div class="p-3 md:p-7 shadow-xs border border-[#AFE0FD] bg-[#FFFFFF]">
+                <h5 class="text-[#2B9ADC] font-semibold">When will the service start after booking service?
+                </h5>
+                <p class="text-sm text-[#868686] mt-3">A Caregiver will be assigned within 48 hours of booking services.
+                    Once you confirm the caregiver, they start the service on the decided start date of
+                    service.
+                </p>
+            </div>
+
+            <div class="p-3 md:p-7 shadow-xs border border-[#AFE0FD] bg-[#FFFFFF]">
+                <h5 class="text-[#2B9ADC] font-semibold">Are all your caregivers trained?
+                </h5>
+                <p class="text-sm text-[#868686] mt-3">The caregivers are Trained in-House for Caregiving Skills,
+                    Professionalism & Mannerism. After the training they are evaluated, and qualified Caregivers are
+                    certified by Curavida Home Health.
+                </p>
+            </div>
+
+            <div class="p-3 md:p-7 shadow-xs border border-[#AFE0FD] bg-[#FFFFFF]">
+                <h5 class="text-[#2B9ADC] font-semibold">Are the caregivers equipped to handle emergency situations?
+
+                </h5>
+                <p class="text-sm text-[#868686] mt-3">Yes. During the training, caregivers are instructed on the
+                    emergency protocol.
+                    In the event of a medical emergency, caregivers have the contact numbers of immediate responders,
+                    hospitals, and physicians readily available.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="relative font-aoboshi-one-regular">
+        <div class="flex md:flex-row border border-white md:w-240 absolute top-35 left-40">
+            <img src="contactus.png" alt="contactus" class="md:w-140  ">
+            <div class="bg-white px-5 p-3 md:p-5 md:px-20 md:w-140 ">
+                <div class="flex flex-col">
+                    <label class="text-sm mb-2 text-[#323A47]">Name</label>
+                    <input class="p-2 w-90 border border-[#868686] rounded-xl  focus:outline-none " type="text"
+                        placeholder="Enter your Name">
+                </div>
+
+                <div class="flex flex-col">
+                    <label class="text-sm mb-2 mt-4 text-[#323A47]">Phone Number</label>
+                    <input class="p-2 w-90 border border-[#868686] rounded-xl  focus:outline-none " type="text"
+                        placeholder="Enter your Phone Name">
+                </div>
+
+                <div class="flex flex-col">
+                    <label class="text-sm mb-2 mt-4 text-[#323A47]">Services</label>
+                    <select class="w-90 p-2  border border-[#868686] rounded-xl focus:outline-none  ">
+                        <option class="text-[#868686]">Caretaker</option>
+                        <option class="text-[#868686]">Homemaker</option>
+                        <option class="text-[#868686]">Pettaker</option>
+                    </select>
+                </div>
+
+
+                <div class="flex flex-col mt-4">
+                    <label class="text-sm mb-2 text-[#323A47]">Message</label>
+                    <textarea
+                        class="p-2 text-[#8D8D8D] border border-[#868686] rounded-xl w-90 focus:outline-none text-sm"
+                        placeholder="Write Your Message" rows="3"> </textarea>
+                </div>
+
+                <div class="mt-4">
+                    <button class="bg-[#F49A31] text-white px-9 py-2 rounded-md">Submit</button>
+                </div>
+
+            </div>
+        </div>
+
+
+        <div class="bg-[#2B9ADC] pt-8 pb-60 font-aoboshi-one-regular">
+            <h1 class="pb-3 flex justify-center text-white font-lightbold text-3xl">Contact Us</h1>
+            <p class="text-center text-[#ECECEC] text-sm">Contact us for personalized home healthcare solutions. Our
+                team is
+                here to
+                help!
+            </p>
+        </div>
+        <div class="bg-linear-to-r from-[#FBF6EE] to-[#A1C4DA] h-100"></div>
+    </section>
+    <footer class=" bg-linear-to-r from-[#FBF6EE] to-[#A1C4DA] px-20 pb-10 font-aoboshi-one-regular">
+        <div class="flex gap-30">
+            <div class="flex-col">
+                <div class="flex items-end ">
+                    <img src="homw.png" alt="" class="w-21 h-21">
+                    <h1 class="text-[#F49A31] text-2xl font-semibold font-inter">CURAVIDA<br>HOME HEALTH</h1>
+                </div>
+                <div class="text-2xl text-[#323A47] font-light mt-5">Looking for assistance?<br>
+                    Need guidance or have<br>
+                    questions?
+                </div>
+                <p class="text-sm text-[#868686] my-6">Our Support team will contact you with in 1hour<br> and provide
+                    you details of
+                    the
+                    best
+                    services<br>
+                    based on you requirements.</p>
+            </div>
+
+
+            <div class="flex gap-20 items-start ">
+                <div class="">
+                    <ul class="text-sm font-light ">ABOUT
+                        <li class="text-sm font-light my-3 text-[#868686]">Our Story</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Testimonials</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Resources</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Policy’s</li>
+                    </ul>
+                </div>
+                <div class="">
+                    <ul class="text-sm font-light">OUR PACKAGES
+                        <li class="text-sm font-light my-3 text-[#868686]">Basic Care </li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Comprehensive Care</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Advanced Care</li>
+                    </ul>
+                </div>
+                <div class="">
+                    <ul class="text-sm font-light text-[#323A47]">OUR SERVICES
+                        <li class="text-sm font-light my-3 text-[#868686]">Elder Care</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Post-Op Care</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Chronic Condition Care</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Terminal Illness Care</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">New born baby & mother Care</li>
+                    </ul>
+                </div>
+                <div class="">
+                    <ul class="text-sm font-light">CONNECT
+                        <li class="text-sm font-light my-3 text-[#868686]">support@curavidahealth.in</li>
+                        <li class="text-sm font-light my-3 text-[#868686]">Contact Us</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+        <div class="flex gap-70 items-center">
+
+            <div class="">
+                <button class="bg-[#2B9ADC] text-white p-2 rounded-full flex gap-1 px-5">Contact Us<svg
+                        xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                        stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round"
+                            d="M17.25 8.25 21 12m0 0-3.75 3.75M21 12H3" />
+                    </svg>
+                </button>
+            </div>
+            <div class="flex gap-6">
+                <div class="relative">
+                    <img src="bluecircle.png" alt="" class="w-9 h-9 ">
+                    <img src="in.png" alt="" class="w-5 h-5 absolute top-1.5 left-2">
+                </div>
+
+                <div class="relative">
+                    <img src="bluecircle.png" alt="" class="w-9 h-9">
+                    <img src="x.png" alt="" class="w-4 h-4 absolute top-2 left-2.5">
+                </div>
+                <div class="relative">
+                    <img src="bluecircle.png" alt="" class="w-9 h-9">
+                    <img src="f.png" alt="" class="w-5 h-5 absolute top-1.5 left-2">
+                </div>
+                <div class="relative">
+                    <img src="bluecircle.png" alt="" class="w-9 h-9">
+                    <img src="insta.png" alt="" class="w-5 h-5 absolute top-2 left-2">
+                </div>
+
+            </div>
+            <div class="text-sm text-[#868686]">@2024 curavida all copyrights reserved</div>
+        </div>
+
+
+
+    </footer>
+</body>
+
+</html>
